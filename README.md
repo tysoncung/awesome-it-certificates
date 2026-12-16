@@ -213,6 +213,21 @@ find this list).
 - **Databricks Machine Learning Associate/Professional**
 - **TensorFlow Developer Certificate** *(retired — Google discontinued it)*
 
+### Anthropic — Claude Certification Program — [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/)
+Formal, proctored (Pearson VUE) certifications. **Open to Claude Partner Network
+organizations only** — registration requires a partner-email domain (not public;
+no personal addresses).
+- **Claude Certified Associate – Foundations** (CCAO-F) (F)
+- **Claude Certified Developer – Foundations** (CCDV-F) (A)
+- **Claude Certified Architect – Foundations** (CCAR-F) (A)
+- **Claude Certified Developer – Professional** (CCDV-P) (P)
+- **Claude Certified Architect – Professional** (CCAR-P) (E)
+
+*Adjacent (not vendor certifications):* **Claude Academy** (academy.claude.com)
+is free training that awards completion badges, not certifications; **Claude
+Frontier Academy** is a nomination-only program leading to a *Claude Resident
+Engineer* / *Claude Frontier Deployed Engineer* badge.
+
 ---
 
 ## Project Management, Governance & Service Management
